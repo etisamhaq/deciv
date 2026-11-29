@@ -1,0 +1,9 @@
+[project]
+name = "deciv"
+version = "0.1.0"
+description = "A 4X-strategy-style visualizer of the real Germany"
+requires-python = ">=3.11"
+dependencies = []  # standard library only, on purpose
+
+[tool.uv]
+package = false
